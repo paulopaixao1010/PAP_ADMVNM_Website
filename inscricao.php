@@ -26,6 +26,8 @@
 	<script src="https://kit.fontawesome.com/b7641fb270.js" crossorigin="anonymous"></script>
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta charset="UTF-8">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script type="text/javascript" src="js/js.js"></script>
 </head>
 <body>
 <header>
@@ -37,7 +39,11 @@
 			<img src="images/logo/logo_clube.png" alt="" class="img">
 		</a>
 	</div>
-	
+	<!--button id="btn-mobile" class="js-open-menu">Menu</button-->
+	<div ID="btn-hamburger" class="js-open-menu">
+		<span id="hamburger" class="js-open-menu"></span>
+	</div>
+
 	<div class="menu-holder">
 		<ul class="menu"> 
 			<li><a href="historia.php">História</a></li>  
@@ -49,6 +55,15 @@
 		    </ul>                              
 			<li><a href="inscricao.php">Inscrição</a></li>
 		</ul>                     
+	</div>
+	<div class="menu-holder-mobile">
+		<ul class="menu"> 
+			<li><a href="historia.php">História</a></li>  
+			<li><a href="complexodesportivo.php">Complexo Desportivo</a></li>    
+			<li><a href="futebol.php">Futebol</a></li>           
+			<li><a href="futsal.php">Futsal</a></li> 
+			<li><a href="inscricao.php">Inscrição</a></li>
+		</ul>  
 	</div>
 </div>
 </header>
@@ -89,39 +104,6 @@
 						<button type="submit" name="enviar" >Enviar</button>
 					</div>
 				</form>
-	<!--<form method="POST" action="">
-			<div class="nome">
-				<label for="name" class="text">Nome </label>
-				<input type="text" name="nome" id="nome" class="text" required />
-			</div>
-			<br>
-			<div class="nome">
-				<label for="birth_date" class="text">Data Nascimento </label>
-				<input name="data" id="data" type="date" class="text"/>
-			</div>
-			<br>
-			<div class="nome">
-				<label for="pincode" class="text">Modalidade </label>
-				<select id="cars" name="cars">
-					<option value="Futebol">Futebol</option>
-					<option value="Futsal">Futsal</option>
-				</select>
-			</div>
-			<br>
-			<div class="nome">
-				<label for="pincode" class="text">Telefone </label>
-				<input type="text" name="telefone" id="telefone" class="text"/>
-			</div>
-			<br>
-			<div class="nome">
-				<label for="email" class="text">Email </label>
-				<input type="email" name="email" id="email"/>
-			</div>
-			<br>
-			<div class="btn">
-				<button type="submit" name="enviar" >Enviar</button>
-			</div>
-	</form>-->
 </div>
 
 <footer>

@@ -69,7 +69,7 @@ if(isset($_POST['Submit'])) {
 </head>
 
 <body>
-<h2>Adicionar Registo</h2>
+<h2>Adicionar Jogador</h2>
 
 <form action="add.php" method="post" name="form" enctype="multipart/form-data">
     <table border="0">

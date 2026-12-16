@@ -85,7 +85,7 @@ while($res = mysqli_fetch_array($result))
 </head>
 
 <body>
-<h2>Editar Registo</h2>
+<h2>Editar Jogador</h2>
 <form action="edit.php" method="post" name="form" enctype="multipart/form-data">
     <table border="0">
 		<tr>

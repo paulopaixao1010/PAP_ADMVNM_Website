@@ -21,7 +21,6 @@
 			<img src="images/logo/logo_clube.png" alt="" class="img">
 		</a>
 	</div>
-	<!--button id="btn-mobile" class="js-open-menu">Menu</button-->
 	<div ID="btn-hamburger" class="js-open-menu">
 		<span id="hamburger" class="js-open-menu"></span>
 	</div>
@@ -54,7 +53,6 @@
 	<div class="title-panel">	
 		<h1>Complexo Desportivo</h1>
 	</div>
-	<br><br>
 	<div class="slideshow-container">
 
 		<div class="mySlides fade">
@@ -77,7 +75,7 @@
 <a class="next" onclick="plusSlides(1)">&#10095;</a>
 
 	</div>
-<br>
+
 
 <div style="text-align:center">
   <span class="dot" onclick="currentSlide(1)"></span> 
@@ -128,12 +126,11 @@ function showSlides(n) {
         <iframe
             width="100%"
             height="350px"
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.3200857519814!2d-8.396714884462101!3d40.40175936447347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2303fd6b4dab37%3A0xf2f343e5f77bde30!2sComplexo%20Desportivo%20Vale%20Das%20Cavadas!5e0!3m2!1spt-PT!2spt!4v1621532974336!5m2!1spt-PT!2spt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe> 
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.3200857519814!2d-8.396714884462101!3d40.40175936447347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2303fd6b4dab37%3A0xf2f343e5f77bde30!2sComplexo%20Desportivo%20Vale%20Das%20Cavadas!5e0!3m2!1spt-PT!2spt!4v1621532974336!5m2!1spt-PT!2spt" width="600" height="450" 
+			style="border:0;" allowfullscreen="" loading="lazy"></iframe> 
         </iframe>
     </div>
 </div>
-
-<br><br>
 
 	<div class="title-panel">	
 		<h1>Inauguração do Sintético</h1>

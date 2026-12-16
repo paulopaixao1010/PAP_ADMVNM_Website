@@ -1,3 +1,35 @@
+<?php
+
+include("config.php");
+
+function imprimeposicao($posicao, $modalidade){
+	global $con;
+$sqlJogador = "SELECT j.Pnome, j.Unome, j.numero,j.imagem, m.modalidade, p.posicao FROM jogador AS j INNER JOIN modalidades AS m 
+			ON m.idModalidade=j.idModalidade INNER JOIN posicoes AS p ON p.idPosicao=j.idPosicao WHERE m.modalidade LIKE '%$modalidade' 
+			AND p.posicao LIKE '%$posicao' ORDER BY j.numero ASC";
+$resultJogador = mysqli_query($con, $sqlJogador);
+$total_linhas = mysqli_num_rows($resultJogador);
+
+if ($total_linhas>0) { 
+	while($resJogador = mysqli_fetch_assoc($resultJogador)) {
+	echo "<table>";
+	echo "<tr>";
+		echo "<th colspan='2'><img class ='img-jogador' width='100' height='100' src='data:image/jpeg;base64," . base64_encode( $resJogador['imagem'] ) . "' /></th>";
+	echo "</tr>";
+	echo "<tr>";
+		echo "<td class='nomeJogador'>".$resJogador['Pnome']."</td>";
+		echo "<th rowspan='2' class='numeroJogador'>".$resJogador['numero']."</th>";
+	echo "</tr>";
+	echo "<tr>";
+		echo "<td class='nomeJogador'>".$resJogador['Unome']."</td>";
+		echo "</tr>";
+}}
+	echo "</table>";
+
+}
+
+?>
+				
 <!DOCTYPE html>
 <html id="top">
 <head>
@@ -8,6 +40,8 @@
 	<script src="https://kit.fontawesome.com/b7641fb270.js" crossorigin="anonymous"></script>
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta charset="UTF-8">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script type="text/javascript" src="js/js.js"></script>
 </head>
 <body>
 <header>
@@ -19,7 +53,11 @@
 			<img src="images/logo/logo_clube.png" alt="" class="img">
 		</a>
 	</div>
-	
+	<!--button id="btn-mobile" class="js-open-menu">Menu</button-->
+	<div ID="btn-hamburger" class="js-open-menu">
+		<span id="hamburger" class="js-open-menu"></span>
+	</div>
+
 	<div class="menu-holder">
 		<ul class="menu"> 
 			<li><a href="historia.php">História</a></li>  
@@ -32,6 +70,15 @@
 			<li><a href="inscricao.php">Inscrição</a></li>
 		</ul>                     
 	</div>
+	<div class="menu-holder-mobile">
+		<ul class="menu"> 
+			<li><a href="historia.php">História</a></li>  
+			<li><a href="complexodesportivo.php">Complexo Desportivo</a></li>    
+			<li><a href="futebol.php">Futebol</a></li>           
+			<li><a href="futsal.php">Futsal</a></li> 
+			<li><a href="inscricao.php">Inscrição</a></li>
+		</ul>  
+	</div>
 </div>
 </header>
 
@@ -39,10 +86,44 @@
 	<div class="title-panel">	
 		<h1>Futebol</h1>
 	</div>
-	<h2>Guarda-Redes</h2>
-	<h2>Defesas</h2>
-	<h2>Médios</h2>
-	<h2>Avançados</h2>
+	<div class="posicoes">
+		<div class="posicoes-content">
+			<h2>Guarda-Redes</h2>
+				<div class="posicoes1">
+				<?php
+					imprimeposicao("Guarda-Redes", "Futebol");
+
+				?>
+				</div>
+		</div>
+		<div class="posicoes-content">
+			<h2>Defesas</h2>
+			<div class="posicoes1">
+				<?php
+					imprimeposicao("Defesa", "Futebol");
+
+				?>
+				</div>
+		</div>
+		<div class="posicoes-content">
+			<h2>Médios</h2>
+			<div class="posicoes1">
+				<?php
+					imprimeposicao("Medio", "Futebol");
+
+				?>
+				</div>
+		</div>
+		<div class="posicoes-content">
+			<h2>Avançados</h2>
+			<div class="posicoes1">
+				<?php
+					imprimeposicao("Avancado", "Futebol");
+
+				?>
+				</div>
+		</div>
+	</div>
 	
 	<a href="#top" class="top">Voltar</a>
 	

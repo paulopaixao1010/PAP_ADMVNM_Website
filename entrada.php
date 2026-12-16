@@ -41,7 +41,8 @@ include_once("config.php");
 $parametro = filter_input(INPUT_GET,"parametro");
 if ($parametro){
    $parametro = "%".$parametro."%";
-   $sql = "SELECT * FROM form AS c, modalidades AS u WHERE c.idModalidade=u.idModalidade AND c.nome LIKE '$parametro' ORDER BY c.nome ASC";
+   $sql = "SELECT * FROM form AS c, modalidades AS u WHERE c.idModalidade=u.idModalidade AND c.nome LIKE '$parametro' 
+   ORDER BY c.nome ASC";
    $result = mysqli_query($con, $sql);
 } 
 else {
@@ -83,7 +84,6 @@ else {
         echo "<td>".$res['modalidade']."</td>";
         echo "<td>".$res['telefone']."</td>";
 
-        /*echo "<td><a href=edit.php?codSapatilha=".$res['codSapatilha']."><input type='button' value='Editar' /></a></td>";*/
 		echo "<td>".$res['email']."</td>";
         echo "<td><a class = 'apagar-btn'href=\"delete.php?idForm=$res[idForm]\" onClick=\"return confirm('Tem a certeza que pretende apagar?')\">Apagar</a></td>";
 
