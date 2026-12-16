@@ -1,1 +1,1 @@
-# PAP_ADMVNM_Website
+Full-stack web application developed as a final secondary school project (PAP), using HTML, CSS, PHP and SQL. The project involved designing responsive user interfaces, developing backend functionality in PHP, managing a relational database, and implementing CRUD operations, data validation and basic security features.
