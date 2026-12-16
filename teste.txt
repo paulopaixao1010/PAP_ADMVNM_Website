@@ -1,0 +1,69 @@
+<div class="title-panel">	
+		<h1>História</h1>
+	</div>
+	
+	<div class="historia-description">	
+		<h2>Associação Desportiva e Cultural de Vila Nova de Monsarros<br>Fundada a 23 de abril de 1963</h2>
+	</div>
+	
+	<div class="historia-img">		
+		<img src="images/historia/historia1.jpg" alt="" class="img">
+	</div>
+		
+	<div class="historia-content">
+		<p>A primeira tentativa de criar em Vila Nova de Monsarros uma estrutura capaz de enquadrar a actividade desportiva, em especial o futebol, remota à década de 50 do século passado. Por essa altura, chegou a ser adquirido um terreno que, apesar de exíguo, se desejava pudesse ser o embrião de um campo de futebol. Tudo não passou de um sonho, que só meados dos anos 60 se tornaram realidade. Com algum esforço e muita dedicação se arranjou outro terreno, em Vale das Cavadas, maior e mais bem localizado, que após obras de terraplenagem se transformou num sofrível recinto para a prática de futebol. O grupo que se aventurou nesta obra logo procurou criar uma agremiação desportiva.<br>
+		Na primeira reunião, realizada na sacristia da capela em 21 de Abril de 1963, estabeleceram-se regras e os princípios que a iriam enformar. Denominada Associação Desportiva e Cultural Nossa Senhora das Neves, utilizava como cores base o azul e o branco. A Comissão Administrativa da nova instituição, presidida pelo pároco de então, Manuel Monteiro, era constituída por Daniel Carvalho Raposo, enfermeiro de profissão e, á época, presidente da Junta de Freguesia Luiz Gonzaga Ferreira e José Luís Esteves Martins, professores Virgílio Ferreira Martins, comerciante, Mário da Costa Moura, guarda-livros e, entre outros, o industrial Joaquim Cerveira Duarte.</p>
+		<p>Constituído o campo de futebol, estavam criadas as condições para se realizarem competições. O primeiro torneio de futebol teve lugar em 1963.</p>
+		<p>Dois anos mais tarde, após diversas diligências, foi oficializada, com a publicação dos estatutos no “Diário do Governo”, a Associação Desportiva e Cultural de Vila Nova de Monsarros, dotada de emblema e bandeira e da divisa “Trabalho e União”.</p>
+		<p>Nos primeiros anos, a associação enfrentou dificuldades financeiras, mas nem por isso deixou de criar e desenvolver outras secções, a par do futebol, que em 1966 inscreveria na historia uma célebre visita da Académica de Coimbra. Uma das primeiras secções, a de atletismo, atingiu grande projecções, graças à classe de alguns atletas e às vitórias alcançadas em diversos pontos do pais, sobretudo por António Painçal, que em 1970 e 1971 chegou a disputar provas com Carlos Lopes, mais tarde campeão olímpico. Posteriormente, seria criada a secção de ténis de mesa.</p>
+	</div>
+</section>
+
+
+
+#historia{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px 10px 20px 10px;
+	background-color: #ffffff;
+}
+
+.title-panel h1 {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: center;
+	line-height: 1.6;
+}
+
+.historia-description h2 {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: center;
+	line-height: 1.6;
+}
+
+.historia-content p {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: justify;
+	font-size: 18px;
+	line-height: 1.6;
+}
+.historia-img{
+	text-align:center;
+}
+.historia-img img {
+	height: 100%;
+	width:70%;
+	object-fit:cover;
+	object-position:right;	
+	max-height: 300px;
+	
+}

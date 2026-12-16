@@ -1,0 +1,845 @@
+body{
+	margin:0;
+	font-family: Roboto, sans-serif;
+}
+
+.wmed{
+	width:92%;
+	max-width: 1500px;
+	margin:0 auto;
+}
+/*Configurações Padrões*/
+ul.menu, .menu li, .menu a{ 
+	margin:0; 
+	padding:0; 
+	list-style:none; 
+	text-decoration:none;
+}
+
+ul.menu ul{ 
+	position:absolute; 
+	display:none; 
+}
+
+/* Configurações nivel 1*/
+
+ul.menu{ 
+	font-family:Roboto, sans-serif; 
+	font-size:18px; 
+	border-radius:5px; 
+	padding:0 5px;    
+	display: flex;
+    align-items: center;
+}
+
+.menu li{ 
+	width:auto; 
+	position:relative;    
+	padding: 15px;
+}
+
+.menu li a{ 
+	display:block; 
+	line-height:20px; 
+	transition:all 0.1s linear; 
+}
+
+/* Configurações nivel 2*/
+
+.menu li:hover > ul.submenu-1{ 
+	display:block; 
+	top:45px; 
+	left:0; 
+	padding:5px; 
+	width:auto; 
+	border-radius:0 0 5px 5px;   
+	z-index: 1;
+}
+
+.menu ul.submenu-1 a{  
+	padding:0 20px; 
+}
+
+/*Configurações de cores*//*nivel 1*/
+
+.menu{
+	background:#ffffff; 
+}
+
+.menu a{ 
+	color:#007acc;
+}
+
+.menu li:hover > a{ 
+	background:#ffffff;  
+	color:#99ebff;
+}
+
+/*nivel 2*/
+
+.submenu-1{ 
+	background:#ffffff;
+}
+
+.submenu-1 a{
+	color:#006bb3;
+}
+
+.submenu-1 li:hover > a{ 
+	background:#ffffff;
+	color:#99ebff;
+}
+
+#btn-mobile{
+	display: none;
+}
+
+#header .logo {
+  font-size: 32px;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#header .logo a {
+  color: #fff;
+}
+
+#header .logo a span {
+  color: #ffc451;
+}
+
+#header .logo img {
+  max-height: 40px;
+}
+ 
+header{
+	background-color:white;
+	position: fixed;
+	width: 100%;
+	z-index:999;
+}
+.container{
+	width: 92%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;    
+	padding: 20px 0;
+	
+}
+
+.logo{
+	height: 80px;
+	margin-right:30px;
+}
+
+.logo img{
+	height:100%;
+	object-fit:contain;
+}
+
+
+.banner{
+	height: 700px;
+	width:100%;
+}
+
+.banner img{
+	height: 100%;
+	width:100%;
+	object-fit:cover;
+	object-position:right;	
+}
+
+/*Historia*/
+
+#historia{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px 30px 20px 30px;
+	background-color: #ffffff;
+}
+
+.content{
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.historia-img{
+	width: 50%;
+	display: block;
+	padding: 20px 20px 20px 20px;
+	text-align:center;
+}
+
+/*.img-historia img{
+	width:50%;
+}*/
+.historia-content{
+	width: 50%;
+	display: block;
+}
+
+.title-panel {
+	padding-top: 100px;
+}
+
+.title-panel h1 {
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: center;
+	font-size: 30px;
+}
+
+.historia-description h2 {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: center;
+	line-height: 1.6;
+	padding-top: 5px;
+	font-weight: 500;
+}
+
+.historia-content p {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: justify;
+	font-size: 18px;
+	line-height: 1.6;
+	padding-top:10px;
+}
+
+.historia-img img {
+	width:100%;
+	object-fit:contain;	
+}
+
+.txt-historia{
+	align-items: left;
+}
+
+.txt-historia p {
+	margin-bottom: 2.5em;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: justify;
+	font-size: 18px;
+	line-height: 1.6;
+	width: 100%;
+}
+
+/*Complexo Desportivo*/
+
+#complexo{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px 30px 20px 30px;
+	background-color: #ffffff;
+}
+
+* {
+	box-sizing: border-box
+}
+
+.mySlides {
+	display: none;
+}
+
+img {
+	vertical-align: middle;
+}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;/*position: static;*/
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+.map{
+	display: flex;
+	align-items: center;
+}
+
+.map-content{
+	width: 50%; 
+	padding-top: 50px; 
+	float: left;
+	padding-right: 10px;
+}
+
+.complexo-description h2 {
+	max-width: 1000px;
+	font-family: Roboto, sans-serif;
+	color: #000000;
+	text-align: center;
+	line-height: 1.6;
+	padding-top: 5px;
+	font-weight: 500;
+}
+
+.inauguracao-img {
+	width: 100%;
+	text-align: center;
+}
+
+.inauguracao-img img{
+    width: 100%;
+    object-fit: contain;
+}
+
+.map-title{
+	font-size: 30px; 
+	font-weight: bold;
+}
+
+map-location{
+	font-size: 18px;
+}
+
+/*Footer*/
+
+footer{
+	position: relative;
+	bottom: 0px; 
+	width: 100%;
+	background: #0066cc;
+	margin-top: 2px;
+}
+
+.main-content{
+	display: flex;
+}
+
+.main-content .box{
+	flex-basis: 50%;
+	padding: 10px 20px;
+	color: #ffffff;
+}
+
+.box h2{
+	font-size: 1.125rem;
+	font-weight: 600;
+	text-transform: uppercase;
+	
+}
+
+.box .footer-content{
+	margin: 20px 0 0 0;
+	position: relative;
+}
+
+.box .footer-content:before{
+	position:absolute;
+	content: '';
+	top: -10px;
+	height: 2px;
+	width: 100%;
+	background: #1a1a1a;
+	
+}
+
+.box .footer-content:after{
+	position: absolute;
+	content: '';
+	height: 2px;
+	width: 15%;
+	background: #660033;
+	top: -10px;
+}
+
+.left ul{
+	margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.left li {
+	margin-bottom: 10px;
+    font-size: 1.0625rem;
+    font-weight: 500;
+}
+
+.left li a{
+	text-decoration: none;
+    color: #ffffff;
+}
+
+.left li a:hover{
+	color: #660033;;
+}
+
+.left .footer-content .social{
+	margin: 20px 0 0 0;
+}
+
+.left .footer-content .social a{
+	padding: 0 2px;
+}
+
+.left .footer-content .social a span{
+	height: 40px;
+	width: 40px;
+	background: #1a1a1a;
+	line-height: 40px;
+	text-align: center;
+	font-size: 18px;
+	border-radius: 5px;
+	transition: 0.3s;
+	color:#ffffff;
+}
+
+.left .footer-content .social a span:hover{
+	background: #660033;
+}
+
+.center .footer-content .fas{
+	font-size: 1.4375rem;
+	background: #1a1a1a;
+	height: 45px;
+	width: 45px;
+	line-height: 45px;
+	text-align: center;
+	border-radius: 50%;
+	transition: 0.3s;
+	cursor: pointer;
+}
+
+/*.center .footer-content .fas:hover{
+	background: #660033;
+}*/
+
+.center .footer-content .text{
+	font-size: 1.0625rem;
+	font-weight: 500;
+	padding-left: 10px;
+}
+
+.center .footer-content .phone{
+	margin: 10px 0;
+}
+
+.right form .text{
+	font-size: 1.0625rem;
+	margin-bottom: 2px;
+	color: #ffffff;
+}
+
+.right form .msg{
+	margin-top: 10px;
+}
+
+.right form input, .right form textarea{
+	width: 100%;
+	font-size: 1.0625rem;
+	background: #ffffff;
+	padding-left: 10px;
+	border: 1px solid #222222;
+}
+
+.right form input:focus,
+.right form textarea:focus{ 
+	outline-color: #3498db;
+}
+
+.right form input{
+	height: 35px;
+}
+
+.right form btn{
+	margin-top: 10px;
+}
+
+.right form .btn button{
+	height: 40px;
+	width: 100%;
+	border: none;
+	outline: none;
+	background: #660033;
+	font-size: 1.0625rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: .3s;
+	color: #ffffff;
+}
+
+.right form .btn button:hover{
+	background: #000066;
+}
+
+/*Inscrição*/
+
+.inscricao{
+	text-align: center;
+    padding: 170px 0px 90px 0px;
+}
+
+.inscricao form .text{
+	font-size: 1.0625rem;
+    margin-bottom: 10px;
+    color: #111111;
+}
+
+.inscricao form .nome{
+    margin-bottom: 10px;
+}
+
+.inscricao form input,select{
+	width: 300px;
+    font-size: 1.0625rem;
+    background: #ffffff;
+    padding-left: 10px;
+    border: 1px solid #111111;
+    outline-color: #3498db;
+    height: 35px;
+}
+
+.inscricao form btn{
+	margin-top: 10px;
+}
+
+.inscricao form .btn button{
+	height: 40px;
+	width: 300px;
+	border: none;
+	outline: none;
+	background: #3498db;
+	font-size: 1.0625rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: .3s;
+	color: #ffffff;
+}
+
+.inscricao form .btn :hover {
+	background-color: #660033;  
+}
+
+.inscricao .imagem{
+	position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+.inscricao .imagem img{
+    height: 100%;
+    width: 100%;
+	object-fit: cover;
+	opacity: 75%;
+}
+
+/*Futebol e Futsal*/
+
+#modalidades{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px 30px 20px 30px;
+	background-color: #ffffff;
+}
+
+.posicoes{
+	width: 100%;
+}
+
+.posicoes1{
+	display: flex;
+	width: 100%;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+}
+
+.img-jogador{
+	width: 225px;
+	height: 275px;
+	border-radius: 20px;
+}
+
+td.nomeJogador{
+	font-size: 20px;
+    text-align: center;
+}
+
+th.numeroJogador{
+	color: #007acc;
+    font-size: 35px;
+    font-weight: bold;
+	text-align: center;
+}
+
+
+/*Gestor*/
+
+.input-gestor{
+	background-color: white;
+    border: none;
+    color: #000000;
+	border: 2px solid #1aa3ff;
+	border-radius: 3px;
+	height: 25px;
+}
+
+.apagar-btn{
+	background-color: white;
+    border: none;
+    color: #000000;
+	border: 2px solid #1aa3ff;
+	border-radius: 3px;
+	text-decoration: none;
+}
+
+/*Botao voltar para o topo*/
+
+.top{
+	position: fixed;
+	padding: 10px;
+	background-color: #007acc;
+	right: 10px;
+	bottom: 50px;
+	color: #fff;
+	font-size: 10px;
+	text-transform: uppercase;
+	text-decoration: none;
+	text-align: center;
+	border-radius: 5px;
+}
+
+/*MENU MOBILE*/
+
+.menu-holder-mobile{
+	display:none;
+	position:fixed;
+	top: 120px;    
+	right: -100%;
+	width:100%;
+    height: calc(100vh - 120px);
+	overflow:auto;
+	background-color:white;
+    transition: all 0.5s ease-in-out;
+}
+.menu-holder-mobile.open{
+	right:0;	
+    transition: all 0.5s ease-in-out;
+}
+@media only screen and (max-width: 900px) {
+    .content{
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		width: 100%;
+	}
+	.historia-img{
+		width: 100%;
+		text-align:center;
+	}
+	.historia-content{
+		width: 100%;
+	}
+	
+	footer{
+		position: relative;
+		bottom: 0px;
+	}
+	
+	.main-content{
+		flex-wrap: wrap;
+		flex-direction: column;
+	}
+	
+	.main-content .box{
+		margin: 5px 0;
+	}
+}
+
+@media only screen and (max-width: 600px) {
+    .map {
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+		width: 100%;
+	}
+	.map-content {
+		width: 100%;
+		padding-top: 50px;
+		float: left;
+	}
+	.map-title{
+		text-align:center;
+		font-size: 30px; 
+		font-weight: bold;
+	}
+
+	.map-location{
+		text-align:center;
+		font-size: 18px;
+	}
+	.top{
+		display: none;
+	}
+	
+	#btn-hamburger{
+		display: flex; 
+		flex-direction:column;
+		cursor:pointer;
+	}
+	#hamburger{
+		height: 4px;
+		width: 30px;
+		display: block;
+		flex-direction:column;
+		background-color: #007acc;
+	}
+		
+	#btn-hamburger::after, 
+	#btn-hamburger::before{
+		content: '';
+		height: 4px;
+		width: 30px;		
+		background-color: #007acc;
+		display:block;
+	}
+	#btn-hamburger::after{
+		margin-top: 5px;
+	}
+		
+	#btn-hamburger::before{
+		margin-bottom:5px;
+	}
+	
+	.open #hamburger{
+		display:none;
+	}
+	
+	#btn-hamburger.open::after{
+		margin-top: -1px;
+		transform: rotate(-45deg);
+	}
+		
+	#btn-hamburger.open::before{
+		margin-bottom: -3px;
+		transform: rotate(45deg);	
+	}
+	
+	.menu-holder{
+		display: none;
+	}
+	
+	.container{
+		justify-content: space-between;
+	}
+	.menu-holder-mobile{
+		display:block;
+	}
+	ul.menu{
+	border-top: 1px solid #007acc;
+    width: 92%;
+    margin: 0 auto;
+    padding-top: 30px;  
+    padding-bottom: 50px;	
+	flex-direction: column;    
+	border-radius: 0;
+	}
+	.logo{
+		z-index:1;
+	}
+	.prev, .next{
+		display: none;
+	}
+}
+
+@media only screen and (max-width: 300px) {
+  .prev, .next {font-size: 11px}
+}
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,63 @@
+### Get All Students
+GET http://localhost:8080/academics/api/student
+Accept: application/json
+
+### Create A New Student
+POST http://localhost:8080/academics/api/student
+Content-Type: application/json
+
+{
+    "username": "john3",
+    "password": "jd",
+    "name": "John Doe",
+    "email": "johndoe@mail.com",
+    "courseCode": 1
+}
+
+
+### Get All Courses
+GET http://localhost:8080/academics/api/course
+Accept: application/json
+
+
+### Create A New Course
+POST http://localhost:8080/academics/api/course
+Content-Type: application/json
+
+{
+  "code": 3333,
+  "name": "Solicitadoria"
+
+}
+
+
+### Send A Email
+POST http://localhost:8080/academics/api/student/ricardo/email
+Content-Type: application/json
+
+{
+  "subject": "assunto",
+  "body": "body"
+
+}
+
+### REQUEST JWT TOKEN
+POST http://localhost:8080/academics/api/auth/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "username": "maria", "password": "123"
+}
+
+### GET ALL STUDENTS
+GET http://localhost:8080/academics/api/student
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJtYXJpYSIsImlhdCI6MTczMjAzMDY4NCwiZXhwIjoxNzMyMDM0Mjg0fQ.Qm8Ud3o3yI0wr7rPX-xBhObySq30zc5v-EFoTX97dNHHN_oEutdWU_fgR_MPFFE8
+
+
+
+### GET ALL STUDENTS
+GET http://localhost:8080/academics/api/student
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJtYXJpYSIsImlhdCI6MTczMjAzMDY4NCwiZXhwIjoxNzMyMDM0Mjg0fQ.Qm8Ud3o3yI0wr7rPX-xBhObySq30zc5v-EFoTX97dNHHN_oEutdWU_fgR_MPFFE8

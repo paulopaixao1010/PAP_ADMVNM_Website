@@ -1,0 +1,21 @@
+input{
+    background-color: white;
+    border: none;
+    color: #000000;
+	border: 2px solid #1aa3ff;
+	border-radius: 3px;
+}
+
+select{
+	background-color: white;
+    border: none;
+    color: #000000;
+	border: 2px solid #1aa3ff;
+	border-radius: 3px;
+}
+body{
+	font-family: Roboto, sans-serif;
+	background-color: azure;
+}
+
+
